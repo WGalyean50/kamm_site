@@ -2,11 +2,150 @@
 
 ## Info
 
-This site was initially set up by Wilson Galyean at the SDx Claude Code Cafe event on 2025-12-06. Claude Code was used to build the site, you will see other example HTML in docs/example_html_gemini.md. 
+This site was initially set up by Wilson Galyean at the SDx Claude Code Cafe event on 2025-12-06. The entire website was built using Claude Code, an AI-powered tool that lets you build and modify websites using natural language (just by describing what you want).
 
-Give this github repo to a developer friend and they can help you build it out! And I strongly recommend using Claude and Claude Code to build the knowledge/skills to improve the site on your own, super empowering and helpful.
+### Getting Started: Three Paths Forward
 
-Cheers!
+**Path 1: Share with a Developer Friend**
+Give this GitHub repository to a developer friend and they can help you make changes to the site.
+
+**Path 2: Learn to Use Claude Code Yourself** (Recommended!)
+You can make changes to this website yourself without learning to code! Here's how:
+
+**Path 3: Just Host It As-Is**
+The site is already live at https://kamm-site.vercel.app - you can use it right now and make changes later.
+
+---
+
+### How to Make Changes Using Claude Code
+
+**Step 1: Get Access to Claude**
+1. Go to https://claude.ai
+2. Sign up for a free account (you'll get some free usage each month)
+3. For unlimited usage, upgrade to Claude Pro ($20/month) - highly recommended if you plan to make changes
+
+**Step 2: Install Claude Code**
+Claude Code is a tool that runs in your terminal (the command-line interface on your computer).
+
+1. Open Terminal on your Mac (press Cmd+Space, type "Terminal", press Enter)
+2. Install Claude Code by copying and pasting this command:
+   ```bash
+   npm install -g @anthropic-ai/claude-code
+   ```
+3. If you don't have npm installed, you'll need to install Node.js first from https://nodejs.org
+
+**Step 3: Open Your Website in Claude Code**
+1. In Terminal, navigate to your website folder:
+   ```bash
+   cd /Users/wilson/cc/1kayla_kamm_site
+   ```
+2. Start Claude Code:
+   ```bash
+   claude-code
+   ```
+3. Claude Code will open - it's like chatting with an AI assistant that can edit your website!
+
+**Step 4: Make Changes by Describing What You Want**
+Instead of writing code, you just describe changes in plain English. For example:
+
+- "Add a new project to the portfolio section. It's called 'Romeo and Juliet' from 2024, I was the costume designer."
+- "Change the contact email to kayla@kaylakammstudio.com"
+- "Update my about section to say I specialize in Shakespearean productions"
+- "Add a new photo to the projects section - I'll provide the image file path"
+
+Claude Code will make the changes for you! You can review each change before accepting it.
+
+**Step 5: Deploy Your Changes**
+Once you're happy with the changes:
+
+1. Claude Code will help you commit the changes to Git (this saves a version)
+2. Push to GitHub:
+   ```bash
+   git push origin main
+   ```
+3. Vercel automatically updates your live site within 1-2 minutes!
+
+---
+
+### How Vercel Hosting Works
+
+**What is Vercel?**
+Vercel is a hosting service that automatically publishes your website to the internet whenever you make changes. It's free for personal projects like this.
+
+**Your Live Site:**
+https://kamm-site.vercel.app
+
+**How to Set Up Custom Domain (Optional):**
+If you want your own domain (like kaylakammstudio.com):
+
+1. Buy a domain from a registrar like Namecheap, Google Domains, or GoDaddy
+2. Go to your Vercel dashboard: https://vercel.com/dashboard
+3. Click on your project → "Settings" → "Domains"
+4. Add your custom domain
+5. Follow Vercel's instructions to update your domain's DNS settings
+6. Wait 24-48 hours for DNS to propagate
+7. Your site will be live at your custom domain!
+
+**Automatic Deployments:**
+Every time you push changes to GitHub (using the command `git push origin main`), Vercel automatically:
+- Detects the change
+- Rebuilds your site (takes about 30 seconds)
+- Publishes the new version
+- Sends you an email confirmation
+
+You don't need to do anything manually - it just works!
+
+---
+
+### Why This Tech Stack is Beginner-Friendly
+
+**No Complex Build Process:** This is a static HTML/CSS/JavaScript site. That means:
+- No need to "compile" or "build" anything
+- You can see exactly what you're editing
+- Changes are immediate when you save files
+
+**Claude Code Does the Hard Part:** You don't need to:
+- Learn HTML, CSS, or JavaScript syntax
+- Understand file structures or organization
+- Debug code errors
+
+Just describe what you want in plain English, and Claude Code handles the technical details.
+
+**Version Control with Git:** Every change is tracked and reversible:
+- Made a mistake? You can undo it
+- Want to see what changed? Git shows you
+- Need to go back to an old version? Git has it saved
+
+---
+
+### Quick Reference: Common Tasks
+
+**Task:** Update project portfolio
+**Claude Code prompt:** "Add a new project to the projects section. Title: [Project Name], Production: [Show Name], Year: [Year], Role: [Your Role]. I'll provide the image separately."
+
+**Task:** Change contact email
+**Claude Code prompt:** "Update the contact email address to [new-email@example.com]"
+
+**Task:** Update your bio
+**Claude Code prompt:** "In the about section, update my philosophy text to say: [your new text]"
+
+**Task:** Add a new section
+**Claude Code prompt:** "Add a new section called 'Press' after the Projects section. Include [describe what you want in this section]"
+
+**Task:** Change colors
+**Claude Code prompt:** "Change the accent color from rust to [color name or hex code]"
+
+---
+
+### Need Help?
+
+- **Claude Code Documentation:** https://claude.ai/docs
+- **Ask Wilson:** He set this up and can help troubleshoot
+- **Ask Claude Directly:** In Claude Code, you can ask questions like "How do I add an image?" or "What does this file do?"
+
+The beauty of this setup is that you have AI assistance built right into the development process. You're not alone - Claude Code is there to help you every step of the way!
+
+Cheers, and happy building!
 
 ## Live Site
 
