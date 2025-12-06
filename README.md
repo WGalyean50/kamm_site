@@ -1,33 +1,33 @@
 # Kayla Kamm Studio Website
 
-A professional portfolio website for Kayla Kamm Studio, specializing in costume and set design for period storytelling.
+## Info
 
-## Quick Start: Deploy to Netlify
+This site was initially set up by Wilson Galyean at the SDx Claude Code Cafe event on 2025-12-06. Claude Code was used to build the site, you will see other example HTML in docs/example_html_gemini.md. 
 
-**Ready to deploy? Follow these steps:**
+Give this github repo to a developer friend and they can help you build it out! And I strongly recommend using Claude and Claude Code to build the knowledge/skills to improve the site on your own, super empowering and helpful.
 
-1. **Push to GitHub:**
+Cheers!
+
+## Live Site
+
+**This site is hosted on Vercel:** https://kamm-site.vercel.app
+
+## Quick Start: Deploy Updates
+
+The site is already deployed to Vercel. To make updates:
+
+1. **Make your changes** to the code locally
+
+2. **Commit and push to GitHub:**
    ```bash
-   git init
    git add .
-   git commit -m "Initial commit: Kayla Kamm Studio website"
-   git branch -M main
-   # Create repository at https://github.com/new first
-   git remote add origin https://github.com/YOUR_USERNAME/kayla-kamm-studio.git
-   git push -u origin main
+   git commit -m "Your update message"
+   git push origin main
    ```
 
-2. **Deploy on Netlify:**
-   - Sign up at https://www.netlify.com
-   - Click "New site from Git"
-   - Connect GitHub and select your repository
-   - Build settings: Leave blank (static site)
-   - Publish directory: `/` (root)
-   - Click "Deploy site"
+3. **Vercel auto-deploys** - Changes will be live within 1-2 minutes
 
-3. **Your site is live!** Netlify will provide a URL like `https://yoursite.netlify.app`
-
-For custom domain setup and detailed deployment options, see the [Deployment Preparation](#deployment-preparation) section below.
+For custom domain setup and other deployment options, see the [Deployment Preparation](#deployment-preparation) section below.
 
 ## Project Overview
 
